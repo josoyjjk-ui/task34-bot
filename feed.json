@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-09T10:22:25.397746+09:00",
+  "updated": "2026-12-09T22:11:26.775956+09:00",
   "youtube": [
+    {
+      "title": "2026.12.09 불개미의 일일시황",
+      "url": "https://www.youtube.com/watch?v=e1htVPa0s8g",
+      "thumbnail": "https://i.ytimg.com/vi/e1htVPa0s8g/mqdefault.jpg",
+      "published": "2026-12-09T15:15:29+09:00"
+    },
     {
       "title": "2026.12.08 불개미의 일일시황",
       "url": "https://www.youtube.com/watch?v=QCo0KnJtRKs",
@@ -24,12 +30,6 @@
       "url": "https://www.youtube.com/watch?v=03g2EmDdbJQ",
       "thumbnail": "https://i.ytimg.com/vi/03g2EmDdbJQ/mqdefault.jpg",
       "published": "2026-12-03T15:35:18+09:00"
-    },
-    {
-      "title": "2026.12.02 불개미의 일일시황",
-      "url": "https://www.youtube.com/watch?v=DovDfHqF0f8",
-      "thumbnail": "https://i.ytimg.com/vi/DovDfHqF0f8/mqdefault.jpg",
-      "published": "2026-12-02T15:10:35+09:00"
     }
   ],
   "telegram": [
