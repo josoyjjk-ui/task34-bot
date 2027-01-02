@@ -1,6 +1,37 @@
 {
-  "updated": "2027-01-02T13:54:46.999055+09:00",
-  "youtube": [],
+  "updated": "2027-01-02T20:56:02.689615+09:00",
+  "youtube": [
+    {
+      "title": "2027.01.01 불개미의 일일시황",
+      "url": "https://www.youtube.com/watch?v=SgBxeBArWe4",
+      "thumbnail": "https://i.ytimg.com/vi/SgBxeBArWe4/mqdefault.jpg",
+      "published": "2027-01-01T19:20:38+09:00"
+    },
+    {
+      "title": "2026.12.31 불개미의 일일시황",
+      "url": "https://www.youtube.com/watch?v=JJDjF92phH0",
+      "thumbnail": "https://i.ytimg.com/vi/JJDjF92phH0/mqdefault.jpg",
+      "published": "2026-12-31T15:15:21+09:00"
+    },
+    {
+      "title": "2026.12.29 불개미의 일일시황",
+      "url": "https://www.youtube.com/watch?v=V7djVIjAqoE",
+      "thumbnail": "https://i.ytimg.com/vi/V7djVIjAqoE/mqdefault.jpg",
+      "published": "2026-12-29T16:37:20+09:00"
+    },
+    {
+      "title": "2026.12.24 불개미의 일일시황",
+      "url": "https://www.youtube.com/watch?v=wBWARzxBSuY",
+      "thumbnail": "https://i.ytimg.com/vi/wBWARzxBSuY/mqdefault.jpg",
+      "published": "2026-12-24T16:15:34+09:00"
+    },
+    {
+      "title": "2026.12.22 불개미의 일일시황",
+      "url": "https://www.youtube.com/watch?v=zeEfmW4tLj0",
+      "thumbnail": "https://i.ytimg.com/vi/zeEfmW4tLj0/mqdefault.jpg",
+      "published": "2026-12-22T15:15:31+09:00"
+    }
+  ],
   "telegram": [
     {
       "title": "🟡 This community is now protected by Collab.Land  Token-gate your community and verify members automatically. Click belo…",
